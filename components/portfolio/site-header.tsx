@@ -7,8 +7,8 @@ import {useState} from "react";
 import {useLocale} from "./locale-provider";
 
 const labels = {
-  fr: {home: "Accueil", work: "Projets", profile: "Profil", contact: "Contact", stage: "Stage · nov. 2026", auto: "auto"},
-  en: {home: "Home", work: "Projects", profile: "Profile", contact: "Contact", stage: "Internship · Nov. 2026", auto: "auto"},
+  fr: {home: "Accueil", work: "Projets", profile: "Profil", contact: "Contact", stage: "Alternance · Sept. 2027", auto: "auto"},
+  en: {home: "Home", work: "Projects", profile: "Profile", contact: "Contact", stage: "Apprenticeship · Sept. 2027", auto: "auto"},
 };
 
 export function SiteHeader() {
