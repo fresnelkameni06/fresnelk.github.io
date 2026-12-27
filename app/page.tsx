@@ -53,7 +53,7 @@ const copy = {
     statement: "I am a digital oilman: I turn raw data into a reliable resource, then into analytics, models and decisions that create value.",
     projects: "Explore my projects",
     profile: "My profile in 30 seconds",
-    availability: "12-month apprenticeship from March 2027",
+    availability: "12-month apprenticeship from Sept 2027",
     dates: "5 weeks at school and 3 weeks at work and full-time availability from March 2028",
     location: "Île-de-France · France",
     roleLabel: "HYBRID PROFILE · ROLE OUTCOME",
